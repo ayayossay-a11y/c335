@@ -3,19 +3,19 @@ import giftData from '@/lib/giftData'
 import GiftClient from '@/components/GiftClient'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://agiftforyouuu.vercel.app'),
+  metadataBase: new URL('https://happybirthdaymoaz.vercel.app/'),
   title: 'Happy Birthday moaz! 🎂',
   description: 'A special birthday message for moaz 🤍',
   openGraph: {
     title: 'Happy Birthday moaz! 🎂',
     description: 'A special birthday message for moaz 🤍',
-    url: 'https://agiftforyouuu.vercel.app',
+    url: 'https://happybirthdaymoaz.vercel.app',
     siteName: 'Birthday Gift',
     type: 'website',
     images: [
       {
-        url: 'https://agiftforyouuu.vercel.app/images/og-cat.jpg',
-        secureUrl: 'https://agiftforyouuu.vercel.app/images/og-cat.jpg',
+        url: 'https://happybirthdaymoaz.vercel.app/images/og-cat.jpg',
+        secureUrl: 'https://happybirthdaymoaz.vercel.app/images/og-cat.jpg',
         width: 1200,
         height: 630,
         type: 'image/jpeg',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Happy Birthday moaz! 🎂',
     description: 'A special birthday message for moaz 🤍',
-    images: ['https://agiftforyouuu.vercel.app/images/og-cat.jpg'],
+    images: ['https://happybirthdaymoaz.vercel.app/images/og-cat.jpg'],
   },
 }
 

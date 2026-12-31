@@ -66,7 +66,7 @@ const ahmedGift: GiftData = {
   loveLetterParagraphs: defaultLoveLetterParagraphs,
   musicCoverImage: "/images/song-cover.jpg",
   musicUrl: "/music/our-song.mp3",
-  songLink: "https://youtu.be/C11sKQphVwk",
+  songLink: "https://www.youtube.com/watch?v=puzYc7lyDBM&feature=shared",
   songTitle: "Our Special Track",
 };
 
